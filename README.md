@@ -1,6 +1,6 @@
 # OpenMetroMaps
 
-This repository is a fork of the original
+This fork is used for the OpenMetroMaps teaching case
 [OpenMetroMaps](https://www.openmetromaps.org) project used for educational purposes. The project was intentionally simplified by removing all web related subprojects.
 
 **Table of Contents**
